@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport">
+        <title>{% block title %}Корзина{% endblock %}</title>
+</head>
+<body>
+       <nav>
+        <a href="/">Главная</a>
+       </nav>
+
+       <main>
+        {% block content%}
+        {% endblock %}
+       </main>
+       
+       <footer>
+        <p>&copy; Описание</p>
+       </footer>
+</body>
+</html>
